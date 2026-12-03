@@ -14,7 +14,7 @@ from google.genai import types
 import fitz  # PyMuPDF
 
 APP_TITLE = "ATS Resume Analyzer"
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-3.5-flash"
 MAX_FILE_SIZE_MB = 10
 MAX_TEXT_CHARS = 45_000
 ALLOWED_TYPES = ("pdf", "docx")
